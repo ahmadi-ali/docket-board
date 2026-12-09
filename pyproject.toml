@@ -8,4 +8,16 @@ version = "0.0.1"
 description = "Placeholder for Docket Board; the first real release will follow."
 readme = "README.md"
 requires-python = ">=3.12"
-classifiers = ["Development Status :: 1 - Planning"]
+classifiers = [
+    "Development Status :: 1 - Planning",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+docket-board = "docket_board:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
